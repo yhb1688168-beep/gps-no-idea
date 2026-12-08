@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `GPS: 'In 200 metres, turn left.' There is no left. There is a lake. I have recalculated your route, your life choices, and frankly, your personality.`;
+const entry = `GPS: 'In 200 metres, turn left.' There is no left. There is a lake. Recalculating your route, your life choices, and frankly, your personality.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
